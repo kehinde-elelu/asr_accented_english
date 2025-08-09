@@ -1,0 +1,23 @@
+# Ignore Python environment and cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore Hugging Face and datasets folders
+stand/
+datasets/
+
+# Ignore environment and secret files
+.env
+hf_token.txt
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+
+text.txt
